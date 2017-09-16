@@ -1,0 +1,22 @@
+
+=encoding utf8
+
+=head1 DESCRIPTION
+
+   "The Earth is safe once more, GIR! Now let's go destroy it!"
+     – Zim
+
+No public interface.
+
+=head1 DEBUGGING
+
+You can set the C<IMPORTER_ZIM_DEBUG> environment variable
+for get some diagnostics information printed to C<STDERR>.
+
+    IMPORTER_ZIM_DEBUG=1
+
+=head1 SEE ALSO
+
+L<Importer::Zim>
+
+=cut
